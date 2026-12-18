@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Window themes (the XML part, used for a split second before Compose draws).
+  - Theme.Ingrediento.Splash: shown while the app starts (green + bowl), then switches to Theme.Ingrediento.
+  - Theme.Ingrediento: plain window in our background colour, so there is never a white flash.
+    It is an AppCompat theme because MainActivity is an AppCompatActivity (needed for the
+    in-app language switch). "DayNight" picks values-night/colors.xml in dark mode by itself.
+-->
+<resources>
+    <style name="Theme.Ingrediento" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+
+    <style name="Theme.Ingrediento.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_bowl_mark</item>
+        <item name="postSplashScreenTheme">@style/Theme.Ingrediento</item>
+    </style>
+</resources>

@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  All text shown in the app. Change wording here (no Kotlin needed), then run the app.
+  Writing style: short, warm, simple English (see Vault/05 UI Design System §8).
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Ingrediento</string>
+
+    <!-- Bottom bar -->
+    <string name="tab_kitchen">Kitchen</string>
+    <string name="tab_saved">Saved</string>
+    <string name="tab_studio">Studio</string>
+
+    <!-- Kitchen -->
+    <string name="greeting_morning">Good morning 👋</string>
+    <string name="greeting_afternoon">Good afternoon 👋</string>
+    <string name="greeting_evening">Good evening 👋</string>
+    <string name="kitchen_title">What\'s in your kitchen?</string>
+    <string name="kitchen_subtitle">Pick the ingredients you have. We\'ll find dishes to try.</string>
+    <string name="kitchen_search_hint">Search aloo, pyaaz, dal…</string>
+    <string name="kitchen_search_clear">Clear search</string>
+    <string name="kitchen_category_all">All</string>
+    <!-- Category chips. The data (recipes.json) keeps English names; only the chip label is translated. -->
+    <string name="category_vegetables">Vegetables</string>
+    <string name="category_dals">Dals &amp; Pulses</string>
+    <string name="category_grains">Grains &amp; Flours</string>
+    <string name="category_dairy">Dairy</string>
+    <string name="category_fruits_nuts">Fruits &amp; Nuts</string>
+    <string name="category_meat">Meat, Fish &amp; Eggs</string>
+    <string name="category_spices">Spices &amp; Masala</string>
+    <string name="category_others">Others</string>
+    <string name="kitchen_settings">Settings</string>
+    <string name="kitchen_staples_label">I have basic masala &amp; staples</string>
+    <string name="kitchen_staples_info">What counts as staples?</string>
+    <string name="kitchen_staples_dialog_title">Basic masala &amp; staples</string>
+    <string name="kitchen_staples_dialog_message">When this is on, we assume you have these at home, so you don\'t need to tap them:</string>
+    <string name="kitchen_no_results_title">No ingredient called \"%1$s\"</string>
+    <string name="kitchen_empty_category_title">Nothing here yet</string>
+    <string name="kitchen_no_results_message">Try another name, like aloo, pyaaz or bhindi.</string>
+    <string name="kitchen_show_all">Show all ingredients</string>
+    <!-- Selection bar. %1$d = ready dishes, %2$d = almost-there dishes -->
+    <plurals name="kitchen_selected_count">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <string name="kitchen_match_preview" tools:ignore="PluralsCandidate">%1$d ready to cook · %2$d almost</string>
+    <string name="kitchen_clear">Clear</string>
+    <string name="kitchen_find_dishes">Find dishes</string>
+    <string name="ok">OK</string>
+    <!-- Recipe book status (shown only while loading or if something went wrong) -->
+    <string name="data_loading_title">Opening your recipe book…</string>
+    <string name="data_loading_message">Getting ingredients and recipes ready.</string>
+    <string name="data_error_title">Couldn\'t load the recipes</string>
+    <string name="data_empty_book">The recipe book is empty.</string>
+
+    <!-- Results ("Dishes for you"). %1$d = a number, %1$s = a name -->
+    <string name="results_title">Dishes for you</string>
+    <string name="results_back">Back to kitchen</string>
+    <string name="results_remove_ingredient">Remove %1$s</string>
+    <string name="results_ready_header" tools:ignore="PluralsCandidate">Ready to cook · %1$d</string>
+    <string name="results_ready_hint">You have everything for these.</string>
+    <string name="results_almost_header" tools:ignore="PluralsCandidate">Almost there · %1$d</string>
+    <string name="results_almost_hint">You only need one or two more things.</string>
+    <string name="results_uses">Uses %1$s</string>
+    <string name="results_missing_chip">+ %1$s</string>
+    <string name="results_minutes">%1$d min</string>
+    <string name="results_serves">Serves %1$d</string>
+    <string name="results_veg">Veg</string>
+    <string name="results_non_veg">Non-veg</string>
+    <string name="results_no_selection_title">Pick a few ingredients</string>
+    <string name="results_no_selection_message">Go back and tap what you have at home.</string>
+    <string name="results_no_dishes_title">No dishes yet</string>
+    <string name="results_no_dishes_message">Try adding one of these. Each one unlocks new dishes:</string>
+    <string name="results_no_dishes_message_plain">Try picking a few more ingredients.</string>
+    <string name="results_filter_clear">Clear filters</string>
+    <string name="results_filter_region">Region</string>
+    <string name="results_filter_any_region">Any region</string>
+    <string name="results_filter_none_title">No dish fits these filters</string>
+    <string name="results_filter_none_message">Your ingredients can make other dishes. Clear the filters to see them.</string>
+    <string name="diet_vegan">Vegan</string>
+    <string name="diet_no_onion_garlic">No onion or garlic</string>
+    <string name="meal_breakfast">Breakfast</string>
+    <string name="meal_main">Main dish</string>
+    <string name="meal_snack">Snack</string>
+    <string name="meal_sweet">Sweet</string>
+    <string name="meal_side">Side dish</string>
+    <plurals name="results_suggestion">
+        <item quantity="one">%1$s · %2$d dish</item>
+        <item quantity="other">%1$s · %2$d dishes</item>
+    </plurals>
+
+    <!-- Recipe Detail. %1$s = names, %1$d = a number -->
+    <string name="detail_back">Back</string>
+    <string name="detail_save">Save recipe</string>
+    <string name="detail_unsave">Remove from saved</string>
+    <!-- Asked before editing a recipe that came with the app (Bhavya's wish). -->
+    <string name="detail_edit_confirm_title">Edit this recipe?</string>
+    <string name="detail_edit_confirm_message">This recipe came with the app. Are you sure you want to change it? Your changes stay even when the app is updated.</string>
+    <string name="detail_edit_confirm_yes">Yes, edit</string>
+    <string name="detail_edit_confirm_no">No</string>
+    <string name="detail_ingredients">Ingredients</string>
+    <string name="detail_steps">Steps</string>
+    <string name="detail_have_everything">You have everything you need. Happy cooking!</string>
+    <string name="detail_still_need">You still need: %1$s</string>
+    <string name="detail_optional">optional</string>
+    <string name="detail_have">you have it</string>
+    <string name="detail_missing">missing</string>
+    <string name="detail_step_number">Step %1$d</string>
+    <string name="detail_not_found_title">Recipe not found</string>
+    <string name="detail_not_found_message">It may have been deleted in Recipe Studio.</string>
+    <string name="detail_also_called">Also called: %1$s</string>
+    <string name="detail_source">Amounts from: %1$s</string>
+    <string name="detail_contains">Contains: %1$s</string>
+    <string name="detail_contains_optional">%1$s (optional)</string>
+    <string name="contains_milk">milk</string>
+    <string name="contains_gluten">gluten (wheat)</string>
+    <string name="contains_peanuts">peanuts</string>
+    <string name="contains_nuts">nuts</string>
+    <string name="contains_sesame">sesame</string>
+    <string name="contains_egg">egg</string>
+    <string name="contains_fish">fish</string>
+    <string name="contains_prawns">prawns</string>
+    <string name="region_pan_india">Pan-India</string>
+    <string name="region_north_india">North India</string>
+    <string name="region_south_india">South India</string>
+    <string name="region_west_india">West India</string>
+    <string name="region_central_india">Central India</string>
+    <string name="region_northeast_india">Northeast India</string>
+    <string name="region_coastal_india">Coastal India</string>
+    <string name="region_gujarat">Gujarat</string>
+    <string name="region_maharashtra">Maharashtra</string>
+    <string name="region_rajasthan">Rajasthan</string>
+    <string name="region_punjab">Punjab</string>
+    <string name="region_uttar_pradesh">Uttar Pradesh</string>
+    <string name="region_bihar">Bihar</string>
+    <string name="region_jharkhand">Jharkhand</string>
+    <string name="region_madhya_pradesh">Madhya Pradesh</string>
+    <string name="region_himachal_pradesh">Himachal Pradesh</string>
+    <string name="region_uttarakhand">Uttarakhand</string>
+    <string name="region_kashmir">Kashmir</string>
+    <string name="region_bengal">Bengal</string>
+    <string name="region_odisha">Odisha</string>
+    <string name="region_assam">Assam</string>
+    <string name="region_manipur">Manipur</string>
+    <string name="region_meghalaya">Meghalaya</string>
+    <string name="region_nagaland">Nagaland</string>
+    <string name="region_mizoram">Mizoram</string>
+    <string name="region_tripura">Tripura</string>
+    <string name="region_arunachal_pradesh">Arunachal Pradesh</string>
+    <string name="region_sikkim">Sikkim</string>
+    <string name="region_goa">Goa</string>
+    <string name="region_karnataka">Karnataka</string>
+    <string name="region_kerala">Kerala</string>
+    <string name="region_tamil_nadu">Tamil Nadu</string>
+    <string name="region_andhra_pradesh">Andhra Pradesh</string>
+    <string name="region_telangana">Telangana</string>
+    <string name="region_sindhi">Sindhi</string>
+    <string name="region_parsi">Parsi</string>
+    <string name="region_east_india">East India</string>
+
+    <!-- Saved -->
+    <string name="saved_title">Saved recipes</string>
+    <string name="saved_subtitle">Your favourite dishes, one tap away.</string>
+    <string name="saved_empty_title">Nothing saved yet</string>
+    <string name="saved_empty_message">Tap ♡ on any recipe to keep it here.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_hint">System follows your phone\'s dark mode.</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_language_note">Dishes, ingredients and steps change language too. A recipe without a translation is shown in English.</string>
+    <!-- Each language's name in the CURRENT app language (shown under its own-script name) -->
+    <string name="language_english">English</string>
+    <string name="language_hindi">Hindi</string>
+    <string name="language_gujarati">Gujarati</string>
+
+    <!-- Studio -->
+    <string name="studio_title">Recipe Studio</string>
+    <string name="studio_subtitle">Add and edit your own recipes. No coding needed.</string>
+    <string name="studio_search_hint">Search your recipes</string>
+    <string name="studio_filter_all">All</string>
+    <string name="studio_badge_built_in">Built-in</string>
+    <string name="studio_badge_mine">Mine</string>
+    <string name="studio_badge_edited">Edited</string>
+    <string name="studio_filter_no_amounts">No amounts</string>
+    <string name="studio_empty_search_title">No recipe found</string>
+    <string name="studio_empty_search_message">Try another name, in English or Hindi/Gujarati.</string>
+    <string name="studio_empty_mine_title">No recipes of your own yet</string>
+    <string name="studio_empty_mine_message">Recipes you add will show up here.</string>
+    <string name="studio_empty_filter_title">Nothing here yet</string>
+    <string name="studio_empty_filter_message">Pick All to see every recipe.</string>
+    <plurals name="studio_ingredients">
+        <item quantity="one">%1$d ingredient</item>
+        <item quantity="other">%1$d ingredients</item>
+    </plurals>
+    <plurals name="studio_steps">
+        <item quantity="one">%1$d step</item>
+        <item quantity="other">%1$d steps</item>
+    </plurals>
+
+    <!-- Studio recipe editor -->
+    <string name="editor_title_new">New recipe</string>
+    <string name="editor_title_edit">Edit recipe</string>
+    <string name="editor_save">Save</string>
+    <string name="editor_close">Close without saving</string>
+    <string name="editor_language_hint">Optional. Anything left empty shows in English.</string>
+    <string name="editor_built_in_note">This is a built-in recipe. After you save, it is marked Edited and app updates won\'t change it.</string>
+    <string name="editor_save_failed">Couldn\'t save. Please try again.</string>
+    <string name="editor_section_details">Details</string>
+    <string name="editor_name">Dish name</string>
+    <string name="editor_description">Short description</string>
+    <string name="editor_cook_time">Time</string>
+    <string name="editor_minutes_suffix">min</string>
+    <string name="editor_servings">Serves</string>
+    <string name="editor_unknown_hint">Leave empty if unsure</string>
+    <string name="editor_section_ingredients">Ingredients</string>
+    <string name="editor_quantity">Quantity, e.g. 2 medium, cubed</string>
+    <string name="editor_quantity_masala">Quantity, e.g. 1 tsp</string>
+    <string name="editor_optional">Optional</string>
+    <string name="editor_remove_ingredient">Remove %1$s</string>
+    <string name="editor_add_ingredient">Add ingredients</string>
+    <string name="editor_section_steps">Steps</string>
+    <string name="editor_step_label">Step %1$d</string>
+    <string name="editor_step_up" tools:ignore="PluralsCandidate">Move step %1$d up</string>
+    <string name="editor_step_down" tools:ignore="PluralsCandidate">Move step %1$d down</string>
+    <string name="editor_step_delete" tools:ignore="PluralsCandidate">Delete step %1$d</string>
+    <string name="editor_add_step">Add step</string>
+    <string name="editor_english_shown">English: %1$s</string>
+    <string name="editor_error_name">Give the dish a name.</string>
+    <string name="editor_error_ingredient">Add at least one main ingredient (salt, oil, masala or optional items don\'t count).</string>
+    <string name="editor_error_steps">Write at least one step.</string>
+    <string name="editor_error_time">Minutes, like 30 (1–1440), or empty</string>
+    <string name="editor_error_servings">People, like 4 (1–50), or empty</string>
+    <string name="editor_discard_title">Discard changes?</string>
+    <string name="editor_discard_message">What you typed will be lost.</string>
+    <string name="editor_discard">Discard</string>
+    <string name="editor_keep_editing">Keep editing</string>
+    <string name="editor_not_found">This recipe no longer exists. It may have been deleted.</string>
+    <string name="editor_picker_title">Add ingredients</string>
+    <!-- Spices + staples (salt, oil, haldi…): own heading in the editor and on the recipe page. -->
+    <string name="section_masala_basics">Masala &amp; basics</string>
+    <string name="editor_masala_hint">Salt, oil, haldi, chilli powder… Tap to add, then tap how much.</string>
+    <string name="editor_add_masala">More spices</string>
+    <!-- Read aloud by TalkBack for a quick-add chip, e.g. "Add Salt". -->
+    <string name="editor_quick_add">Add %1$s</string>
+    <string name="editor_picker_done">Done</string>
+    <!-- Delete a recipe (editor) + the "Undo" message at the bottom of the screen. %1$s = recipe name -->
+    <string name="editor_delete">Delete recipe</string>
+    <string name="editor_delete_title">Delete %1$s?</string>
+    <string name="editor_this_recipe">this recipe</string>
+    <string name="editor_delete_message_builtin">This recipe came with the app. It also leaves Saved, and app updates won\'t bring it back (Settings → Reset to built-in data can). You can tap Undo right after.</string>
+    <string name="editor_delete_message_mine">It also leaves Saved. You can tap Undo right after.</string>
+    <string name="editor_delete_confirm">Delete</string>
+    <string name="editor_delete_cancel">Cancel</string>
+    <string name="editor_delete_failed">Couldn\'t delete. Please try again.</string>
+    <string name="recipe_deleted">%1$s deleted</string>
+    <string name="undo">Undo</string>
+    <!-- Settings: Reset to built-in data -->
+    <string name="settings_section_data">Your recipes</string>
+    <string name="settings_reset_title">Reset to built-in data</string>
+    <string name="settings_reset_hint">Brings back the recipes that came with the app, if you deleted or changed them. Your own recipes and your ♡ stay.</string>
+    <string name="settings_reset_button">Reset…</string>
+    <string name="settings_reset_dialog_title">Reset built-in recipes?</string>
+    <string name="settings_reset_dialog_message">Built-in recipes you deleted come back, and your changes to built-in recipes are undone. Your own recipes (Mine) and everything you saved with ♡ stay.</string>
+    <string name="settings_reset_confirm">Reset</string>
+    <string name="settings_reset_done">Done. The built-in recipes are back as they came with the app.</string>
+    <string name="settings_reset_failed">Couldn\'t reset. Nothing was changed.</string>
+    <string name="cancel">Cancel</string>
+    <!-- Ingredient manager (Studio -> Ingredients) -->
+    <string name="studio_ingredients_title">Ingredients</string>
+    <string name="studio_ingredients_subtitle">Add new ones, or change names, emoji and staples.</string>
+    <string name="ingredients_title">Ingredients</string>
+    <string name="ingredients_search_hint">Search aloo, आलू, jeera…</string>
+    <string name="ingredients_new">New ingredient</string>
+    <string name="ingredients_badge_staple">Staple</string>
+    <string name="ingredients_missing_translation">Hindi or Gujarati name missing</string>
+    <string name="ingredients_empty_title">No ingredient called \"%1$s\"</string>
+    <string name="ingredients_empty_message">Tap New ingredient to add it.</string>
+    <string name="picker_add_new">Add \"%1$s\" as a new ingredient</string>
+    <string name="ingredient_editor_title_new">New ingredient</string>
+    <string name="ingredient_editor_title_edit">Edit ingredient</string>
+    <string name="ingredient_name">Name (English)</string>
+    <string name="ingredient_name_hi">Name in Hindi</string>
+    <string name="ingredient_name_gu">Name in Gujarati</string>
+    <string name="ingredient_translation_hint">Shown when the app is in that language. You can add it later.</string>
+    <string name="ingredient_category">Category</string>
+    <string name="ingredient_emoji">Emoji</string>
+    <string name="ingredient_emoji_hint">Optional. Use the 😊 key on your keyboard. No emoji? The first letter is shown.</string>
+    <string name="ingredient_aliases">Other names</string>
+    <string name="ingredient_aliases_hint">Separate with commas, e.g. aloo, bataka. Kitchen search finds these too.</string>
+    <string name="ingredient_staple">Every kitchen has this</string>
+    <string name="ingredient_staple_hint">Like salt or oil. With \"I have basic masala &amp; staples\" on, dishes count it as already there.</string>
+    <string name="ingredient_error_name">Give the ingredient a name.</string>
+    <string name="ingredient_error_name_taken">There is already an ingredient with this name.</string>
+    <string name="ingredient_error_emoji">Use just one emoji.</string>
+    <string name="ingredient_builtin_note">This ingredient came with the app. Your changes stay even when the app is updated.</string>
+    <string name="ingredient_not_found">This ingredient doesn\'t exist any more.</string>
+    <string name="ingredient_delete">Delete ingredient</string>
+    <string name="ingredient_delete_title">Delete %1$s?</string>
+    <string name="ingredient_delete_message">This can\'t be undone.</string>
+    <plurals name="ingredient_used_by">
+        <item quantity="one">Used in %1$d recipe. Remove it from that recipe first.</item>
+        <item quantity="other">Used in %1$d recipes. Remove it from those recipes first.</item>
+    </plurals>
+    <!-- Settings: Back up your recipes (Export / Import), see data/backup/RecipeBackup.kt -->
+    <string name="settings_backup_title">Back up your recipes</string>
+    <string name="settings_backup_hint">Export saves every recipe and ingredient in one file. Keep it somewhere safe, for example in Google Drive. Import brings recipes back from such a file, also on a new phone.</string>
+    <string name="settings_export_button">Export…</string>
+    <string name="settings_import_button">Import…</string>
+    <plurals name="settings_export_done">
+        <item quantity="one">Saved: %1$d recipe and %2$d ingredients.</item>
+        <item quantity="other">Saved: %1$d recipes and %2$d ingredients.</item>
+    </plurals>
+    <string name="settings_export_failed">Couldn\'t save the file. Try again, or choose another place.</string>
+    <string name="settings_import_dialog_title">Import recipes?</string>
+    <plurals name="settings_import_new_recipes">
+        <item quantity="one">%1$d new recipe</item>
+        <item quantity="other">%1$d new recipes</item>
+    </plurals>
+    <plurals name="settings_import_changed_recipes">
+        <item quantity="one">%1$d recipe replaced by the file\'s version</item>
+        <item quantity="other">%1$d recipes replaced by the file\'s version</item>
+    </plurals>
+    <plurals name="settings_import_new_ingredients">
+        <item quantity="one">%1$d new ingredient</item>
+        <item quantity="other">%1$d new ingredients</item>
+    </plurals>
+    <plurals name="settings_import_changed_ingredients">
+        <item quantity="one">%1$d ingredient replaced by the file\'s version</item>
+        <item quantity="other">%1$d ingredients replaced by the file\'s version</item>
+    </plurals>
+    <plurals name="settings_import_same_recipes">
+        <item quantity="one">%1$d recipe is already the same</item>
+        <item quantity="other">%1$d recipes are already the same</item>
+    </plurals>
+    <plurals name="settings_import_more">
+        <item quantity="one">and %1$d more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+    <string name="settings_import_dialog_note">Nothing on your phone is deleted, and your ♡ stay.</string>
+    <string name="settings_import_confirm">Import</string>
+    <string name="settings_import_done">Done. The recipes from the file are on your phone now.</string>
+    <string name="settings_import_nothing">Nothing to import: your phone already has everything in this file.</string>
+    <string name="settings_import_unreadable">This isn\'t an Ingrediento recipe file, or it is damaged. Nothing was changed.</string>
+    <plurals name="settings_import_problems">
+        <item quantity="one">This file has %1$d mistake, so nothing was changed:</item>
+        <item quantity="other">This file has %1$d mistakes, so nothing was changed:</item>
+    </plurals>
+    <string name="settings_import_failed">Couldn\'t import. Nothing was changed.</string>
+    <!-- How your data works (Settings -> last row; ui/settings/DataInfoScreen.kt) -->
+    <string name="data_info_title">How your data works</string>
+    <string name="data_info_row_hint">Where your recipes are kept, and how to keep them safe.</string>
+    <string name="data_info_phone_title">It all stays on your phone</string>
+    <string name="data_info_phone_body">Ingrediento needs no account and no internet. Your recipes, ingredients and ♡ are kept in a small database on this phone, and nobody else can see them.</string>
+    <string name="data_info_builtin_title">Recipes that come with the app</string>
+    <string name="data_info_builtin_body">The app brings its own recipes. When an app update adds or improves recipes, your phone gets them by itself. A recipe you made or changed is never overwritten.</string>
+    <string name="data_info_changes_title">Your changes</string>
+    <string name="data_info_changes_body">Mine = recipes you made. Edited = recipes from the app that you changed. A recipe you delete stays deleted, even after an update. Reset to built-in data (in Settings) brings the app\'s recipes back; your own recipes stay.</string>
+    <string name="data_info_backup_title">Keep a backup</string>
+    <string name="data_info_backup_body">Uninstalling the app, or clearing its storage, deletes your recipes. Export saves all of them in one file: keep it somewhere safe, for example in Google Drive. On a new phone, use Import.</string>
+    <string name="data_info_import_title">Import never deletes</string>
+    <string name="data_info_import_body">Import adds the recipes from a file. If your phone already has the same recipe, the file\'s version is used. Recipes that aren\'t in the file stay, and so do your ♡.</string>
+
+    <!-- Settings -> Always at home (the staples list) -->
+    <string name="settings_section_kitchen">Your kitchen</string>
+    <string name="staples_title">Always at home</string>
+    <string name="staples_row_hint">Salt, oil, haldi… Tick what you never run out of.</string>
+    <string name="staples_hint">Ticked things count as already there. You don\'t have to tap them.</string>
+    <plurals name="staples_count">
+        <item quantity="one">%1$d thing always at home</item>
+        <item quantity="other">%1$d things always at home</item>
+    </plurals>
+    <string name="staples_usual">Back to the usual list</string>
+    <string name="staples_empty_message">Check the spelling, or add it in Studio → Ingredients.</string>
+    <string name="staples_change">Change the list</string>
+
+    <!-- Opening animation: the app version under the logo -->
+    <string name="opening_version">Version %1$s</string>
+
+    <!-- Ingredient editor: note under the emoji box of built-in ingredients -->
+    <string name="ingredient_emoji_icon_hint">This ingredient has its own picture, so the emoji is not shown.</string>
+
+    <!-- Quick guide (first start): ui/guide/QuickGuide.kt -->
+    <string name="guide_step">Step %1$d of %2$d</string>
+    <string name="guide_pick_title">Tap what you have</string>
+    <string name="guide_pick_body">Tap everything you have at home, like Potato or Onion. Tap again to untick. Then tap Next.</string>
+    <string name="guide_find_title">Now find your dishes</string>
+    <string name="guide_find_body">Your picks gather here, with how many dishes you can already cook. Tap Find dishes.</string>
+    <string name="guide_open_title">Choose a dish</string>
+    <string name="guide_open_body">Ready to cook: you have everything. Almost there: only 1–2 things missing. Tap a dish to open its recipe, ♡ to save it.</string>
+    <string name="guide_next">Next</string>
+    <string name="guide_skip">Skip guide</string>
+    <string name="guide_done">Got it</string>
+    <string name="settings_guide_title">Show the quick guide again</string>
+    <string name="settings_guide_hint">3 steps: pick, find, cook</string>
+</resources>

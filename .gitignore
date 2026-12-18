@@ -1,0 +1,35 @@
+# Android / Gradle build output
+android/.gradle/
+android/build/
+android/app/build/
+android/*/build/
+android/local.properties
+android/.kotlin/
+android/captures/
+android/.idea/
+android/app/.idea/
+*.apk
+*.aab
+# Signed release output (APK + R8 mapping.txt): made by Build → Generate Signed APK
+android/app/release/
+
+# Signing keys: NEVER commit these
+*.jks
+*.keystore
+keystore.properties
+
+# Obsidian personal layout files
+Vault/.obsidian/workspace*.json
+Vault/.trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project notes (Obsidian vault): kept on this laptop only, not on GitHub (Bhavya, 2026-12-17)
+Vault/
+
+# Claude Code notes: kept on this laptop only, not on GitHub (Bhavya, 2026-12-18)
+CLAUDE.md
+START HERE.md

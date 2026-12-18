@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Lint settings. Lint = Android's automatic code checker (gradlew.bat lintDebug).
+  Only ignore a warning here when we KNOW it is wrong for this project, and say why.
+-->
+<lint>
+    <!-- Lint says "mipmap-anydpi-v26 is unnecessary", but moving the adaptive launcher icons
+         out of the -v26 folder makes the build fail (AAPT: resource mipmap/ic_launcher not found).
+         See Vault/12 Fixes Log, 2026-12-11. -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+    </issue>
+    <!-- Compose BOM is pinned to 2026.09.00 on purpose: newer BOMs need Android SDK 37.1. -->
+    <issue id="GradleDependency">
+        <ignore regexp="compose-bom" />
+    </issue>
+</lint>

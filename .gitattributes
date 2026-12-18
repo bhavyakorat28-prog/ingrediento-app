@@ -1,0 +1,11 @@
+# Keep line endings safe on Windows
+* text=auto
+gradlew text eol=lf
+# recipes.json and exported backups: always LF (Unix) line endings, so pasting an export
+# over recipes.json only shows real changes (BackupTest compares them line for line).
+*.json text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.ttf binary
+*.webp binary
+*.png binary

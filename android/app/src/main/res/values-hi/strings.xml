@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HINDI (हिंदी) version of values/strings.xml. Same names, Hindi text.
+  DRAFT written by Claude (2026-12-13): Bhavya reviews every line before release.
+  Style: everyday spoken Hindi ("डिश", "सेव", "स्टेप"), not bookish words.
+  Search examples (aloo, pyaaz…) stay in English letters because search works on those.
+  Keep every %1$s / %1$d exactly as it is: the app puts a name or number there.
+  A string missing here is shown in English (no crash), and StringsTranslationTest reports it.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Bottom bar -->
+    <string name="tab_kitchen">रसोई</string>
+    <string name="tab_saved">सेव किए</string>
+    <string name="tab_studio">स्टूडियो</string>
+
+    <!-- Kitchen -->
+    <string name="greeting_morning">सुप्रभात 👋</string>
+    <string name="greeting_afternoon">नमस्ते 👋</string>
+    <string name="greeting_evening">शुभ संध्या 👋</string>
+    <string name="kitchen_title">आपकी रसोई में क्या है?</string>
+    <string name="kitchen_subtitle">घर पर जो सामान है, उसे चुनें। हम बताएँगे कि क्या बना सकते हैं।</string>
+    <string name="kitchen_search_hint">खोजें: aloo, pyaaz, dal…</string>
+    <string name="kitchen_search_clear">खोज हटाएँ</string>
+    <string name="kitchen_category_all">सब</string>
+    <string name="category_vegetables">सब्ज़ियाँ</string>
+    <string name="category_dals">दालें</string>
+    <string name="category_grains">अनाज और आटा</string>
+    <string name="category_dairy">डेयरी</string>
+    <string name="category_fruits_nuts">फल और मेवे</string>
+    <string name="category_meat">मांस, मछली और अंडे</string>
+    <string name="category_spices">मसाले</string>
+    <string name="category_others">अन्य</string>
+    <string name="kitchen_settings">सेटिंग्स</string>
+    <string name="kitchen_staples_label">मेरे पास बेसिक मसाले और ज़रूरी सामान है</string>
+    <string name="kitchen_staples_info">ज़रूरी सामान में क्या आता है?</string>
+    <string name="kitchen_staples_dialog_title">बेसिक मसाले और ज़रूरी सामान</string>
+    <string name="kitchen_staples_dialog_message">यह चालू होने पर हम मान लेते हैं कि ये चीज़ें आपके घर पर हैं, इसलिए इन्हें चुनने की ज़रूरत नहीं:</string>
+    <string name="kitchen_no_results_title">\"%1$s\" नाम की कोई चीज़ नहीं मिली</string>
+    <string name="kitchen_empty_category_title">यहाँ अभी कुछ नहीं है</string>
+    <string name="kitchen_no_results_message">कोई और नाम आज़माएँ, जैसे aloo, pyaaz या bhindi।</string>
+    <string name="kitchen_show_all">सारी चीज़ें दिखाएँ</string>
+    <plurals name="kitchen_selected_count">
+        <item quantity="one">%1$d चुना</item>
+        <item quantity="other">%1$d चुने</item>
+    </plurals>
+    <string name="kitchen_match_preview" tools:ignore="PluralsCandidate">%1$d बनाने को तैयार · %2$d लगभग</string>
+    <string name="kitchen_clear">हटाएँ</string>
+    <string name="kitchen_find_dishes">डिश ढूँढें</string>
+    <string name="ok">ठीक है</string>
+    <string name="data_loading_title">आपकी रेसिपी बुक खुल रही है…</string>
+    <string name="data_loading_message">सामान और रेसिपी तैयार हो रही हैं।</string>
+    <string name="data_error_title">रेसिपी लोड नहीं हो पाईं</string>
+    <string name="data_empty_book">रेसिपी बुक खाली है।</string>
+
+    <!-- Results -->
+    <string name="results_title">आपके लिए डिश</string>
+    <string name="results_back">रसोई पर वापस</string>
+    <string name="results_remove_ingredient">%1$s हटाएँ</string>
+    <string name="results_ready_header" tools:ignore="PluralsCandidate">बनाने को तैयार · %1$d</string>
+    <string name="results_ready_hint">इनके लिए आपके पास सब कुछ है।</string>
+    <string name="results_almost_header" tools:ignore="PluralsCandidate">लगभग तैयार · %1$d</string>
+    <string name="results_almost_hint">बस एक-दो चीज़ें और चाहिए।</string>
+    <string name="results_uses">इसमें: %1$s</string>
+    <string name="results_missing_chip">+ %1$s</string>
+    <string name="results_minutes">%1$d मिनट</string>
+    <string name="results_serves">%1$d लोगों के लिए</string>
+    <string name="results_veg">शाकाहारी</string>
+    <string name="results_non_veg">मांसाहारी</string>
+    <string name="results_no_selection_title">कुछ सामान चुनें</string>
+    <string name="results_no_selection_message">वापस जाकर वो चीज़ें चुनें जो घर पर हैं।</string>
+    <string name="results_no_dishes_title">अभी कोई डिश नहीं</string>
+    <string name="results_no_dishes_message">इनमें से कुछ जोड़कर देखें। हर एक से नई डिश खुलती हैं:</string>
+    <string name="results_no_dishes_message_plain">कुछ और सामान चुनकर देखें।</string>
+    <string name="results_filter_clear">फ़िल्टर हटाएँ</string>
+    <string name="results_filter_region">इलाक़ा</string>
+    <string name="results_filter_any_region">कोई भी इलाक़ा</string>
+    <string name="results_filter_none_title">इन फ़िल्टर से कोई डिश नहीं मिली</string>
+    <string name="results_filter_none_message">आपके सामान से दूसरी डिश बन सकती हैं। उन्हें देखने के लिए फ़िल्टर हटाएँ।</string>
+    <string name="diet_vegan">वीगन</string>
+    <string name="diet_no_onion_garlic">बिना प्याज़-लहसुन</string>
+    <string name="meal_breakfast">नाश्ता</string>
+    <string name="meal_main">मुख्य खाना</string>
+    <string name="meal_snack">स्नैक</string>
+    <string name="meal_sweet">मिठाई</string>
+    <string name="meal_side">साथ में</string>
+    <plurals name="results_suggestion">
+        <item quantity="one">%1$s · %2$d डिश</item>
+        <item quantity="other">%1$s · %2$d डिश</item>
+    </plurals>
+
+    <!-- Recipe Detail -->
+    <string name="detail_back">वापस</string>
+    <string name="detail_save">रेसिपी सेव करें</string>
+    <string name="detail_unsave">सेव से हटाएँ</string>
+    <string name="detail_edit_confirm_title">यह रेसिपी बदलें?</string>
+    <string name="detail_edit_confirm_message">यह रेसिपी ऐप के साथ आई है। क्या आप सच में इसे बदलना चाहते हैं? ऐप अपडेट होने पर भी आपके बदलाव बने रहेंगे।</string>
+    <string name="detail_edit_confirm_yes">हाँ, बदलें</string>
+    <string name="detail_edit_confirm_no">नहीं</string>
+    <string name="detail_ingredients">सामग्री</string>
+    <string name="detail_steps">बनाने का तरीक़ा</string>
+    <string name="detail_have_everything">आपके पास सब कुछ है। मज़े से बनाइए!</string>
+    <string name="detail_still_need">अभी चाहिए: %1$s</string>
+    <string name="detail_optional">ज़रूरी नहीं</string>
+    <string name="detail_have">आपके पास है</string>
+    <string name="detail_missing">नहीं है</string>
+    <string name="detail_step_number">स्टेप %1$d</string>
+    <string name="detail_not_found_title">रेसिपी नहीं मिली</string>
+    <string name="detail_not_found_message">हो सकता है इसे रेसिपी स्टूडियो में हटा दिया गया हो।</string>
+    <string name="detail_also_called">दूसरे नाम: %1$s</string>
+    <string name="detail_source">मात्रा का स्रोत: %1$s</string>
+    <string name="detail_contains">इसमें है: %1$s</string>
+    <string name="detail_contains_optional">%1$s (ज़रूरी नहीं)</string>
+    <string name="contains_milk">दूध</string>
+    <string name="contains_gluten">ग्लूटेन (गेहूँ)</string>
+    <string name="contains_peanuts">मूँगफली</string>
+    <string name="contains_nuts">मेवे</string>
+    <string name="contains_sesame">तिल</string>
+    <string name="contains_egg">अंडा</string>
+    <string name="contains_fish">मछली</string>
+    <string name="contains_prawns">झींगा</string>
+    <string name="region_pan_india">पूरा भारत</string>
+    <string name="region_north_india">उत्तर भारत</string>
+    <string name="region_south_india">दक्षिण भारत</string>
+    <string name="region_west_india">पश्चिम भारत</string>
+    <string name="region_central_india">मध्य भारत</string>
+    <string name="region_northeast_india">पूर्वोत्तर भारत</string>
+    <string name="region_coastal_india">तटीय भारत</string>
+    <string name="region_gujarat">गुजरात</string>
+    <string name="region_maharashtra">महाराष्ट्र</string>
+    <string name="region_rajasthan">राजस्थान</string>
+    <string name="region_punjab">पंजाब</string>
+    <string name="region_uttar_pradesh">उत्तर प्रदेश</string>
+    <string name="region_bihar">बिहार</string>
+    <string name="region_jharkhand">झारखंड</string>
+    <string name="region_madhya_pradesh">मध्य प्रदेश</string>
+    <string name="region_himachal_pradesh">हिमाचल प्रदेश</string>
+    <string name="region_uttarakhand">उत्तराखंड</string>
+    <string name="region_kashmir">कश्मीर</string>
+    <string name="region_bengal">बंगाल</string>
+    <string name="region_odisha">ओडिशा</string>
+    <string name="region_assam">असम</string>
+    <string name="region_manipur">मणिपुर</string>
+    <string name="region_meghalaya">मेघालय</string>
+    <string name="region_nagaland">नागालैंड</string>
+    <string name="region_mizoram">मिज़ोरम</string>
+    <string name="region_tripura">त्रिपुरा</string>
+    <string name="region_arunachal_pradesh">अरुणाचल प्रदेश</string>
+    <string name="region_sikkim">सिक्किम</string>
+    <string name="region_goa">गोवा</string>
+    <string name="region_karnataka">कर्नाटक</string>
+    <string name="region_kerala">केरल</string>
+    <string name="region_tamil_nadu">तमिलनाडु</string>
+    <string name="region_andhra_pradesh">आंध्र प्रदेश</string>
+    <string name="region_telangana">तेलंगाना</string>
+    <string name="region_sindhi">सिंधी</string>
+    <string name="region_parsi">पारसी</string>
+    <string name="region_east_india">पूर्वी भारत</string>
+
+    <!-- Saved -->
+    <string name="saved_title">सेव की हुई रेसिपी</string>
+    <string name="saved_subtitle">आपकी पसंदीदा डिश, बस एक टैप दूर।</string>
+    <string name="saved_empty_title">अभी कुछ सेव नहीं है</string>
+    <string name="saved_empty_message">किसी भी रेसिपी पर ♡ दबाएँ, वह यहाँ आ जाएगी।</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_section_appearance">दिखावट</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_hint">\"सिस्टम\" आपके फ़ोन के डार्क मोड के हिसाब से चलता है।</string>
+    <string name="settings_theme_system">सिस्टम</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_section_language">भाषा</string>
+    <string name="settings_language_note">डिश, सामान और बनाने का तरीक़ा भी इसी भाषा में दिखेगा। जिस रेसिपी का अनुवाद नहीं है, वह अंग्रेज़ी में दिखेगी।</string>
+    <string name="language_english">अंग्रेज़ी</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_gujarati">गुजराती</string>
+
+    <!-- Studio -->
+    <string name="studio_title">रेसिपी स्टूडियो</string>
+    <string name="studio_subtitle">अपनी रेसिपी जोड़ें और बदलें। कोडिंग की ज़रूरत नहीं।</string>
+    <string name="studio_search_hint">अपनी रेसिपी खोजें</string>
+    <string name="studio_filter_all">सभी</string>
+    <string name="studio_badge_built_in">पहले से</string>
+    <string name="studio_badge_mine">मेरी</string>
+    <string name="studio_badge_edited">बदली गई</string>
+    <string name="studio_filter_no_amounts">मात्रा नहीं</string>
+    <string name="studio_empty_search_title">कोई रेसिपी नहीं मिली</string>
+    <string name="studio_empty_search_message">कोई और नाम आज़माएँ, अंग्रेज़ी या हिंदी/गुजराती में।</string>
+    <string name="studio_empty_mine_title">अभी आपकी अपनी कोई रेसिपी नहीं</string>
+    <string name="studio_empty_mine_message">आप जो रेसिपी जोड़ेंगे, वे यहाँ दिखेंगी।</string>
+    <string name="studio_empty_filter_title">यहाँ अभी कुछ नहीं है</string>
+    <string name="studio_empty_filter_message">सारी रेसिपी देखने के लिए \"सभी\" चुनें।</string>
+    <plurals name="studio_ingredients">
+        <item quantity="one">%1$d सामग्री</item>
+        <item quantity="other">%1$d सामग्रियाँ</item>
+    </plurals>
+    <plurals name="studio_steps">
+        <item quantity="one">%1$d स्टेप</item>
+        <item quantity="other">%1$d स्टेप</item>
+    </plurals>
+
+    <!-- Studio recipe editor -->
+    <string name="editor_title_new">नई रेसिपी</string>
+    <string name="editor_title_edit">रेसिपी बदलें</string>
+    <string name="editor_save">सेव करें</string>
+    <string name="editor_close">बिना सेव किए बंद करें</string>
+    <string name="editor_language_hint">ज़रूरी नहीं। जो खाली छोड़ेंगे, वह अंग्रेज़ी में दिखेगा।</string>
+    <string name="editor_built_in_note">यह पहले से मौजूद रेसिपी है। सेव करने के बाद यह \"बदली गई\" हो जाएगी और ऐप अपडेट इसे नहीं बदलेंगे।</string>
+    <string name="editor_save_failed">सेव नहीं हो सका। फिर से कोशिश करें।</string>
+    <string name="editor_section_details">जानकारी</string>
+    <string name="editor_name">डिश का नाम</string>
+    <string name="editor_description">छोटा विवरण</string>
+    <string name="editor_cook_time">समय</string>
+    <string name="editor_minutes_suffix">मिनट</string>
+    <string name="editor_servings">कितने लोग</string>
+    <string name="editor_unknown_hint">पक्का न हो तो खाली छोड़ें</string>
+    <string name="editor_section_ingredients">सामग्री</string>
+    <string name="editor_quantity">मात्रा, जैसे 2 मध्यम, कटे हुए</string>
+    <string name="editor_quantity_masala">मात्रा, जैसे 1 छोटा चम्मच</string>
+    <string name="editor_optional">ज़रूरी नहीं</string>
+    <string name="editor_remove_ingredient">%1$s हटाएँ</string>
+    <string name="editor_add_ingredient">सामग्री जोड़ें</string>
+    <string name="editor_section_steps">स्टेप</string>
+    <string name="editor_step_label">स्टेप %1$d</string>
+    <string name="editor_step_up">स्टेप %1$d ऊपर करें</string>
+    <string name="editor_step_down">स्टेप %1$d नीचे करें</string>
+    <string name="editor_step_delete">स्टेप %1$d हटाएँ</string>
+    <string name="editor_add_step">स्टेप जोड़ें</string>
+    <string name="editor_english_shown">अंग्रेज़ी: %1$s</string>
+    <string name="editor_error_name">डिश का नाम लिखें।</string>
+    <string name="editor_error_ingredient">कम से कम एक मुख्य सामग्री जोड़ें (नमक, तेल, मसाला या ज़रूरी-नहीं वाली चीज़ें नहीं गिनी जातीं)।</string>
+    <string name="editor_error_steps">कम से कम एक स्टेप लिखें।</string>
+    <string name="editor_error_time">मिनट, जैसे 30 (1–1440), या खाली</string>
+    <string name="editor_error_servings">लोग, जैसे 4 (1–50), या खाली</string>
+    <string name="editor_discard_title">बदलाव छोड़ दें?</string>
+    <string name="editor_discard_message">जो आपने लिखा है, वह मिट जाएगा।</string>
+    <string name="editor_discard">छोड़ दें</string>
+    <string name="editor_keep_editing">लिखते रहें</string>
+    <string name="editor_not_found">यह रेसिपी अब नहीं है। शायद हटा दी गई है।</string>
+    <string name="editor_picker_title">सामग्री जोड़ें</string>
+    <string name="section_masala_basics">मसाले और ज़रूरी सामान</string>
+    <string name="editor_masala_hint">नमक, तेल, हल्दी, लाल मिर्च… टैप करके जोड़ें, फिर मात्रा चुनें।</string>
+    <string name="editor_add_masala">और मसाले</string>
+    <string name="editor_quick_add">%1$s जोड़ें</string>
+    <string name="editor_picker_done">हो गया</string>
+    <!-- Delete a recipe (editor) + the "Undo" message at the bottom of the screen. %1$s = recipe name -->
+    <string name="editor_delete">रेसिपी हटाएँ</string>
+    <string name="editor_delete_title">%1$s हटाएँ?</string>
+    <string name="editor_this_recipe">यह रेसिपी</string>
+    <string name="editor_delete_message_builtin">यह रेसिपी ऐप के साथ आई है। यह \"सेव किए\" से भी हट जाएगी, और ऐप अपडेट होने पर वापस नहीं आएगी (सेटिंग्स → ऐप की मूल रेसिपी वापस लाएँ से आ सकती है)। हटाने के तुरंत बाद आप \"वापस लाएँ\" दबा सकते हैं।</string>
+    <string name="editor_delete_message_mine">यह \"सेव किए\" से भी हट जाएगी। हटाने के तुरंत बाद आप \"वापस लाएँ\" दबा सकते हैं।</string>
+    <string name="editor_delete_confirm">हटाएँ</string>
+    <string name="editor_delete_cancel">रद्द करें</string>
+    <string name="editor_delete_failed">हटाया नहीं जा सका। फिर से कोशिश करें।</string>
+    <string name="recipe_deleted">%1$s हटा दी गई</string>
+    <string name="undo">वापस लाएँ</string>
+    <!-- Settings: Reset to built-in data -->
+    <string name="settings_section_data">आपकी रेसिपी</string>
+    <string name="settings_reset_title">ऐप की मूल रेसिपी वापस लाएँ</string>
+    <string name="settings_reset_hint">ऐप के साथ आई जो रेसिपी आपने हटाई या बदली थीं, वे पहले जैसी वापस आ जाएँगी। आपकी अपनी रेसिपी और ♡ बने रहेंगे।</string>
+    <string name="settings_reset_button">रीसेट…</string>
+    <string name="settings_reset_dialog_title">ऐप की रेसिपी रीसेट करें?</string>
+    <string name="settings_reset_dialog_message">ऐप की जो रेसिपी आपने हटाई थीं, वे वापस आ जाएँगी, और ऐप की रेसिपी में किए गए आपके बदलाव मिट जाएँगे। आपकी अपनी रेसिपी (मेरी) और ♡ से सेव की गई रेसिपी बनी रहेंगी।</string>
+    <string name="settings_reset_confirm">रीसेट करें</string>
+    <string name="settings_reset_done">हो गया। ऐप की रेसिपी फिर से पहले जैसी हैं।</string>
+    <string name="settings_reset_failed">रीसेट नहीं हो सका। कुछ नहीं बदला।</string>
+    <string name="cancel">रद्द करें</string>
+    <!-- Ingredient manager (Studio -> Ingredients) -->
+    <string name="studio_ingredients_title">सामग्री</string>
+    <string name="studio_ingredients_subtitle">नई सामग्री जोड़ें, या नाम, इमोजी और रोज़ की चीज़ें बदलें।</string>
+    <string name="ingredients_title">सामग्री</string>
+    <string name="ingredients_search_hint">खोजें: aloo, आलू, jeera…</string>
+    <string name="ingredients_new">नई सामग्री</string>
+    <string name="ingredients_badge_staple">रोज़ की चीज़</string>
+    <string name="ingredients_missing_translation">हिंदी या गुजराती नाम बाकी है</string>
+    <string name="ingredients_empty_title">\"%1$s\" नाम की कोई सामग्री नहीं</string>
+    <string name="ingredients_empty_message">इसे जोड़ने के लिए \"नई सामग्री\" दबाएँ।</string>
+    <string name="picker_add_new">\"%1$s\" को नई सामग्री के रूप में जोड़ें</string>
+    <string name="ingredient_editor_title_new">नई सामग्री</string>
+    <string name="ingredient_editor_title_edit">सामग्री बदलें</string>
+    <string name="ingredient_name">नाम (अंग्रेज़ी में)</string>
+    <string name="ingredient_name_hi">हिंदी में नाम</string>
+    <string name="ingredient_name_gu">गुजराती में नाम</string>
+    <string name="ingredient_translation_hint">ऐप उस भाषा में हो तब दिखता है। बाद में भी जोड़ सकते हैं।</string>
+    <string name="ingredient_category">श्रेणी</string>
+    <string name="ingredient_emoji">इमोजी</string>
+    <string name="ingredient_emoji_hint">ज़रूरी नहीं। कीबोर्ड की 😊 कुंजी से चुनें। इमोजी न हो तो पहला अक्षर दिखेगा।</string>
+    <string name="ingredient_aliases">दूसरे नाम</string>
+    <string name="ingredient_aliases_hint">कॉमा से अलग करें, जैसे aloo, bataka। किचन की खोज इन्हें भी ढूँढती है।</string>
+    <string name="ingredient_staple">यह हर रसोई में होता है</string>
+    <string name="ingredient_staple_hint">जैसे नमक या तेल। \"मेरे पास बेसिक मसाले और ज़रूरी सामान है\" चालू हो तो डिश में इसे पहले से मौजूद माना जाता है।</string>
+    <string name="ingredient_error_name">सामग्री का नाम लिखें।</string>
+    <string name="ingredient_error_name_taken">इस नाम की सामग्री पहले से है।</string>
+    <string name="ingredient_error_emoji">सिर्फ़ एक इमोजी लिखें।</string>
+    <string name="ingredient_builtin_note">यह सामग्री ऐप के साथ आई है। ऐप अपडेट होने पर भी आपके बदलाव बने रहेंगे।</string>
+    <string name="ingredient_not_found">यह सामग्री अब मौजूद नहीं है।</string>
+    <string name="ingredient_delete">सामग्री हटाएँ</string>
+    <string name="ingredient_delete_title">%1$s हटाएँ?</string>
+    <string name="ingredient_delete_message">इसे वापस नहीं लाया जा सकेगा।</string>
+    <plurals name="ingredient_used_by">
+        <item quantity="one">%1$d रेसिपी में इस्तेमाल हुई है। पहले उस रेसिपी से हटाएँ।</item>
+        <item quantity="other">%1$d रेसिपी में इस्तेमाल हुई है। पहले उन रेसिपी से हटाएँ।</item>
+    </plurals>
+    <!-- Settings: Back up your recipes (Export / Import) -->
+    <string name="settings_backup_title">अपनी रेसिपी का बैकअप लें</string>
+    <string name="settings_backup_hint">एक्सपोर्ट हर रेसिपी और सामग्री को एक फ़ाइल में सेव करता है। इसे किसी सुरक्षित जगह रखें, जैसे Google Drive में। इम्पोर्ट ऐसी फ़ाइल से रेसिपी वापस लाता है, नए फ़ोन पर भी।</string>
+    <string name="settings_export_button">एक्सपोर्ट…</string>
+    <string name="settings_import_button">इम्पोर्ट…</string>
+    <plurals name="settings_export_done">
+        <item quantity="one">सेव हो गया: %1$d रेसिपी और %2$d सामग्री।</item>
+        <item quantity="other">सेव हो गया: %1$d रेसिपी और %2$d सामग्री।</item>
+    </plurals>
+    <string name="settings_export_failed">फ़ाइल सेव नहीं हो सकी। फिर से कोशिश करें, या कोई दूसरी जगह चुनें।</string>
+    <string name="settings_import_dialog_title">रेसिपी इम्पोर्ट करें?</string>
+    <plurals name="settings_import_new_recipes">
+        <item quantity="one">%1$d नई रेसिपी</item>
+        <item quantity="other">%1$d नई रेसिपी</item>
+    </plurals>
+    <plurals name="settings_import_changed_recipes">
+        <item quantity="one">%1$d रेसिपी फ़ाइल वाले रूप से बदल दी जाएगी</item>
+        <item quantity="other">%1$d रेसिपी फ़ाइल वाले रूप से बदल दी जाएँगी</item>
+    </plurals>
+    <plurals name="settings_import_new_ingredients">
+        <item quantity="one">%1$d नई सामग्री</item>
+        <item quantity="other">%1$d नई सामग्री</item>
+    </plurals>
+    <plurals name="settings_import_changed_ingredients">
+        <item quantity="one">%1$d सामग्री फ़ाइल वाले रूप से बदल दी जाएगी</item>
+        <item quantity="other">%1$d सामग्री फ़ाइल वाले रूप से बदल दी जाएँगी</item>
+    </plurals>
+    <plurals name="settings_import_same_recipes">
+        <item quantity="one">%1$d रेसिपी पहले से वैसी ही है</item>
+        <item quantity="other">%1$d रेसिपी पहले से वैसी ही हैं</item>
+    </plurals>
+    <plurals name="settings_import_more">
+        <item quantity="one">और %1$d</item>
+        <item quantity="other">और %1$d</item>
+    </plurals>
+    <string name="settings_import_dialog_note">आपके फ़ोन से कुछ भी नहीं हटेगा, और आपके ♡ बने रहेंगे।</string>
+    <string name="settings_import_confirm">इम्पोर्ट करें</string>
+    <string name="settings_import_done">हो गया। फ़ाइल की रेसिपी अब आपके फ़ोन में हैं।</string>
+    <string name="settings_import_nothing">इम्पोर्ट करने को कुछ नहीं: इस फ़ाइल की हर चीज़ आपके फ़ोन में पहले से है।</string>
+    <string name="settings_import_unreadable">यह Ingrediento की रेसिपी फ़ाइल नहीं है, या ख़राब है। कुछ नहीं बदला।</string>
+    <plurals name="settings_import_problems">
+        <item quantity="one">इस फ़ाइल में %1$d गलती है, इसलिए कुछ नहीं बदला:</item>
+        <item quantity="other">इस फ़ाइल में %1$d गलतियाँ हैं, इसलिए कुछ नहीं बदला:</item>
+    </plurals>
+    <string name="settings_import_failed">इम्पोर्ट नहीं हो सका। कुछ नहीं बदला।</string>
+    <!-- How your data works -->
+    <string name="data_info_title">आपका डेटा कैसे काम करता है</string>
+    <string name="data_info_row_hint">आपकी रेसिपी कहाँ रहती हैं, और उन्हें सुरक्षित कैसे रखें।</string>
+    <string name="data_info_phone_title">सब कुछ आपके फ़ोन में रहता है</string>
+    <string name="data_info_phone_body">Ingrediento को न अकाउंट चाहिए, न इंटरनेट। आपकी रेसिपी, सामग्री और ♡ इसी फ़ोन के एक छोटे डेटाबेस में रहते हैं, और कोई और उन्हें नहीं देख सकता।</string>
+    <string name="data_info_builtin_title">ऐप के साथ आने वाली रेसिपी</string>
+    <string name="data_info_builtin_body">ऐप अपनी रेसिपी साथ लाता है। जब ऐप अपडेट में नई या बेहतर रेसिपी आती हैं, तो वे आपके फ़ोन में अपने-आप आ जाती हैं। आपकी बनाई या बदली हुई रेसिपी अपडेट से कभी नहीं बदलती।</string>
+    <string name="data_info_changes_title">आपके बदलाव</string>
+    <string name="data_info_changes_body">मेरी = आपकी बनाई रेसिपी। बदली गई = ऐप की वे रेसिपी जिन्हें आपने बदला। जो रेसिपी आप हटाते हैं, वह अपडेट के बाद भी हटी रहती है। सेटिंग्स का ‘ऐप की मूल रेसिपी वापस लाएँ’ ऐप की रेसिपी वापस लाता है; आपकी अपनी रेसिपी बनी रहती हैं।</string>
+    <string name="data_info_backup_title">बैकअप रखें</string>
+    <string name="data_info_backup_body">ऐप अनइंस्टॉल करने, या उसका स्टोरेज साफ़ करने से आपकी रेसिपी मिट जाती हैं। एक्सपोर्ट उन सबको एक फ़ाइल में सेव करता है: उसे किसी सुरक्षित जगह रखें, जैसे Google Drive में। नए फ़ोन पर इम्पोर्ट करें।</string>
+    <string name="data_info_import_title">इम्पोर्ट कभी कुछ नहीं हटाता</string>
+    <string name="data_info_import_body">इम्पोर्ट फ़ाइल की रेसिपी जोड़ता है। अगर आपके फ़ोन में वही रेसिपी पहले से है, तो फ़ाइल वाला रूप रखा जाता है। जो रेसिपी फ़ाइल में नहीं हैं, वे बनी रहती हैं, और आपके ♡ भी।</string>
+
+    <!-- Settings -> Always at home (the staples list) -->
+    <string name="settings_section_kitchen">आपकी रसोई</string>
+    <string name="staples_title">घर पर हमेशा</string>
+    <string name="staples_row_hint">नमक, तेल, हल्दी… जो कभी ख़त्म नहीं होता, उस पर टिक करें।</string>
+    <string name="staples_hint">टिक की हुई चीज़ें पहले से मौजूद मानी जाती हैं। उन्हें चुनने की ज़रूरत नहीं।</string>
+    <plurals name="staples_count">
+        <item quantity="one">%1$d चीज़ हमेशा घर पर</item>
+        <item quantity="other">%1$d चीज़ें हमेशा घर पर</item>
+    </plurals>
+    <string name="staples_usual">सामान्य सूची पर वापस</string>
+    <string name="staples_empty_message">स्पेलिंग देखें, या स्टूडियो → सामग्री में इसे जोड़ें।</string>
+    <string name="staples_change">सूची बदलें</string>
+
+    <!-- Opening animation: the app version under the logo -->
+    <string name="opening_version">वर्ज़न %1$s</string>
+
+    <!-- Ingredient editor: note under the emoji box of built-in ingredients -->
+    <string name="ingredient_emoji_icon_hint">इस सामग्री की अपनी तस्वीर है, इसलिए इमोजी नहीं दिखता।</string>
+
+    <!-- Quick guide (first start): ui/guide/QuickGuide.kt -->
+    <string name="guide_step">चरण %1$d / %2$d</string>
+    <string name="guide_pick_title">जो है, उस पर टैप करें</string>
+    <string name="guide_pick_body">घर में जो भी है, उस पर टैप करें, जैसे आलू या प्याज़। हटाने के लिए फिर से टैप करें। फिर आगे पर टैप करें।</string>
+    <string name="guide_find_title">अब अपनी डिश ढूँढें</string>
+    <string name="guide_find_body">आपकी चुनी चीज़ें यहाँ दिखती हैं, साथ में कितनी डिश अभी बन सकती हैं। डिश ढूँढें पर टैप करें।</string>
+    <string name="guide_open_title">डिश चुनें</string>
+    <string name="guide_open_body">बनाने को तैयार: सब कुछ आपके पास है। लगभग तैयार: बस 1–2 चीज़ें कम हैं। रेसिपी खोलने के लिए डिश पर टैप करें, सेव करने के लिए ♡।</string>
+    <string name="guide_next">आगे</string>
+    <string name="guide_skip">गाइड छोड़ें</string>
+    <string name="guide_done">समझ आ गया</string>
+    <string name="settings_guide_title">छोटी गाइड फिर से दिखाएँ</string>
+    <string name="settings_guide_hint">3 चरण: चुनें, ढूँढें, पकाएँ</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Colours needed BEFORE Compose starts (window + splash screen background).
+  Everything else lives in ui/theme/Color.kt. Dark-mode versions: values-night/colors.xml.
+-->
+<resources>
+    <color name="window_background">#F1EBDD</color> <!-- Warm Cream -->
+    <!-- Splash screen and opening animation: the same in light and dark (ui/OpeningAnimation.kt). -->
+    <color name="splash_background">#263C32</color> <!-- Forest Green -->
+</resources>
